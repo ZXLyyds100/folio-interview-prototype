@@ -6,7 +6,7 @@
 
 [**Live Interactive Demo (GitHub Pages)**](https://zxlyyds100.github.io/folio-interview-prototype/) · [**Browse Single-File Prototype (`index.html`)**](./index.html)
 
-![Folio Interview Notes — Light Liquid Glass](docs/screenshots/01-notes-light.png)
+![Folio Living Ink — WebGL2 3D-Relief Marbled Fluid & Dark Liquid Glass](docs/screenshots/00-living-ink-notes.png)
 
 ---
 
@@ -44,10 +44,15 @@
 - 取消无意义的嵌套边框卡片与 `[A]/[S]` 字母方块，依靠 `0.5px` 极细分割线、等宽序号（`01`、`02`）、清晰字重层级与留白构建阅读秩序。
 - 所有切换器采用原生 **macOS 凹槽分段控制器（Segmented Control）** 与独立 Portal 挂载的毛玻璃下拉菜单，避免原生 `<select>` 割裂感与容器裁切。
 
-### 3. macOS Liquid Glass 桌面与双向动态收起
+### 3. WebGL2 实时 3D 浮雕墨韵流体引擎（Inkora-Inspired Fluid Ink）
 
-- **6 套光暗自适应静物壁纸**：涵盖 5 套明调与 1 套暗调（`Dark Slate Studio`）壁纸，切换时窗口、侧边栏、Menu Bar、Dock、光学游标与阴影自动完成明暗液态玻璃材质重构；支持 `Clear / Frosted` 两档玻璃通透度切换。
-- **仿 macOS 桌面双向交互**：点击窗口外桌面空白处，窗口沿对应 Dock 图标方向动态缩放收起（Genie 动效），完整呈现静物壁纸；**再次点击桌面任意位置**或任意 Dock 图标即刻平滑弹回。
+内置完整 9 着色器 **WebGL2 Navier-Stokes 不可压缩流体求解器**（`RGBA16F` 乒乓帧缓冲 + 20 步 Jacobi 压力投影 + 涡量约束 + 空间梯度 3D 浮雕法线光照 + 胶片微粒防色带）：
+
+![Living Ink Full-Bleed WebGL2 Marbled Fluid Desktop](docs/screenshots/00-living-ink-desktop.png)
+
+- **专属 `墨韵流体 · Living Ink` 暗夜底图**：青瓷绿（`#63C4A8`）、宣纸象牙白（`#EFE9DC`）、印泥朱砂红（`#E2533A`）与琥珀金（`#E3A857`）在深邃玄黑背景中交织卷曲成 3D 大理石纹墨韵，穿透悬浮的 macOS 液态玻璃窗口形成实时折射光晕。
+- **全底图自适应与实时交互**：支持在全部 6 张明/暗 A2A 静物底图上自适应切换水墨矿石质感（明调透明水墨浮雕 / 暗调发光流墨）；移动鼠标随处搅动墨水，在桌面**拖动**可绘制旋涡墨带，点击底栏**「滴一滴墨」** / 右键 / `Space` 可触发六向散射墨花；顶部波浪图标（快捷键 `I`）随时开关流体引擎。
+- **仿 macOS 桌面双向交互**：点击窗口外桌面空白处，窗口沿对应 Dock 图标方向动态缩放收起（Genie 动效）；**再次点击桌面任意位置**或任意 Dock 图标即刻平滑弹回。
 
 ---
 
@@ -93,6 +98,9 @@
 
 | 操作 / 快捷键 | 说明 |
 | --- | --- |
+| **移动 / 拖动桌面背景** | 实时搅动 WebGL2 3D 浮雕墨水流体；拖动桌面可绘制旋涡而不误触收起窗口 |
+| **右键桌面 / `Space` / 滴一滴墨** | 在画布上触发六向散射墨花爆发 |
+| **顶部波浪图标 / `I`** | 开启或暂停实时墨韵流体引擎 |
 | **拖动 3D 光学玻璃游标** | 顺滑拖拽实时切换面试进展阶段（松手自动磁吸落位，支持方向键微调） |
 | **顶部 `中 / EN` 切换 / `L`** | 中英文双语一键切换（默认中文） |
 | **点击桌面空白处** | 动态收起窗口至 Dock；**再次点击桌面任意位置**恢复窗口 |
